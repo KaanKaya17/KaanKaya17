@@ -9,6 +9,7 @@ Software developer from Türkiye, interested in backend and mobile development.
 - [BarcodeScanner-OSS](https://github.com/KaanKaya17/BarcodeScanner-OSS) — Android food barcode scanner with portion-based nutrition and a Node.js catalog API powered by Open Food Facts.
 - [BDOHelper-Releases](https://github.com/KaanKaya17/BDOHelper-Releases) — Black Desert için Türkçe Windows masaüstü yardımcısının kurulum paketleri ve sürüm notları.
 - [BirthdayReminder](https://github.com/KaanKaya17/BirthdayReminder) — Türkçe ve İngilizce çevrimdışı doğum günü hatırlatıcısı. \| Offline birthday reminders for Android with snoozing, a widget, and JSON backups.
+- [bitcoin](https://github.com/KaanKaya17/bitcoin) — Bitcoin Core integration/staging tree
 - [ErasmusMobileApp](https://github.com/KaanKaya17/ErasmusMobileApp) — BlueSteps is a multilingual Android app for the We BLUE Erasmus+ project, with marine species guides, 3D models, and quizzes.
 - [FitLog](https://github.com/KaanKaya17/FitLog) — Daily Calorie Track APP For Android
 - [Followtrail](https://github.com/KaanKaya17/Followtrail) — Followtrail: a local, open-source tool for your Instagram follow history. Review and compare data exports on Windows; records stay encrypted on your device. Not affiliated with Instagram or Meta.
